@@ -2,7 +2,8 @@
 
 ## Aspiring Cybersecurity Engineer & AI/IoT Innovator
 
-I am a Grade 12 developer focused on **defensive cybersecurity, secure hardware-software integration, and localized computing**. My technical methodology prioritizes building resilient, offline-first infrastructure tailored to Ethiopia's infrastructure and cultural landscapes.
+I am a developer focused on 
+**defensive cybersecurity, secure hardware-software integration, and localized computing. My technical methodology prioritizes building resilient, offline-first infrastructure tailored to Ethiopia's infrastructure and cultural landscapes.
 
 - 🔭 **I’m currently working on:** Secure, offline-first system architectures for localized public safety and accessibility (SafeWound & Neuro-Vision blueprints).
 - 🌱 **I’m currently learning:** Advanced network penetration testing, OSINT methodologies, and hardware-level IoT security frameworks.
